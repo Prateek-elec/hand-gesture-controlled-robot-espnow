@@ -67,6 +67,16 @@ Quick reference: MPU6050 SDA → D2 (GPIO4), SCL → D1 (GPIO5). MDD10A PWM1/DIR
 - Failsafe: stop the robot if no packet arrives for 200 ms
 - Swap the hand unit for a glove with a flex sensor to trigger a gripper
 
+## More projects
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/line-maze-solver-bot-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/line-maze-solver-bot-pcb/main/docs/banner.png" alt="Line & maze solver"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/line-maze-solver-bot-pcb">Line & maze solver</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/PIXBIT"><img src="https://raw.githubusercontent.com/Prateek-elec/PIXBIT/main/docs/banner.png" alt="PIXBIT handheld console"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/PIXBIT">PIXBIT handheld console</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/esp-devboard-prateek"><img src="https://raw.githubusercontent.com/Prateek-elec/esp-devboard-prateek/main/docs/banner.png" alt="ESP32-C3 dev board"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/esp-devboard-prateek">ESP32-C3 dev board</a></b></sub></td>
+</tr>
+</table>
+
 ## License
 
 [MIT](LICENSE) © Prateek Sarkar
