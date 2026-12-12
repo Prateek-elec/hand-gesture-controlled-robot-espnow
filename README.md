@@ -67,6 +67,25 @@ Quick reference: MPU6050 SDA → D2 (GPIO4), SCL → D1 (GPIO5). MDD10A PWM1/DIR
 - Failsafe: stop the robot if no packet arrives for 200 ms
 - Swap the hand unit for a glove with a flex sensor to trigger a gripper
 
+## Applications
+
+- Gesture-controlled robot car demo
+- Learning ESP-NOW peer-to-peer radio
+- IMU tilt to motor control mapping
+
+## FAQ
+
+<details><summary><b>What is ESP-NOW?</b></summary>
+
+Espressif's low-latency peer-to-peer protocol; ESP boards talk directly without Wi-Fi access point.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **gesture controlled robot** · **ESP-NOW robot** · **MPU6050 gesture car** · **ESP8266 robot car** · **hand gesture robot Arduino**.
+
+
 ## More projects
 
 <table>
